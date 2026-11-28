@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- METHOD: granularity of Shore's `cone-decls` (generated constants such as structure projections are folded into their source declaration; absence of their own name is not evidence). Four claims added (C140–C143).
 - New finding `findings/D1a-linkdiv-in-the-lower-branch.md` (first analysis by H. Nashida; partly replicated): which conjuncts of `LinkDIV_at` the lower estimate uses.
 - The step from `joint_a_ramified_holds` to `Data.SlopeIneq` through `Frame_at` documented; `IdentU` correction in D1 (observation by H. Nashida).
 - 17 claims added (C123–C139). D1.a and N1 updated in the register; our public question marked as answered.
