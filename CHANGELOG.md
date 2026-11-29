@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- METHOD.md §4: link to C. Yıldırım's Polymath message on `constants.csv.gz` added to the acknowledgment.
 - METHOD.md and SOURCES.md: Shore's `constants.csv.gz` added as the source for structure fields and other generated constants (same L3a evidence, finer granularity); example `D7.T_win`. Pointed out by C. Yıldırım.
 - New finding `findings/U5-M4-and-TheoremFSharp.md`: Rubinstein's Proposition M4 (zeta paper v2) compared with `TheoremFSharp`; the conclusion of `TheoremFSharp` follows from M4 through `FrameLA1` (deduction from the statements, not formalized in Lean). 22 claims added (C144–C165). U5 added to the register.
 - METHOD: granularity of Shore's `cone-decls` (generated constants such as structure projections are folded into their source declaration; absence of their own name is not evidence). Four claims added (C140–C143).
