@@ -13,6 +13,7 @@
 J. Shore, [`rh-proof-dependencies`](https://github.com/james-shore/rh-proof-dependencies) v0.2.1, `cone-decls.txt.gz`: 804,912 names of project declarations used by the kernel proof terms of the five final theorems.
 - SHA-256 `b0c968a99cd89ab1aa8db9d4af2f69722810903181d6f6094553e3420b02f297`, published in the repository's [`SHA256SUMS`](https://github.com/james-shore/rh-proof-dependencies/blob/70fbb2fc21fed8de3c02d9f6df0b6067bf22e879/SHA256SUMS) (commit `70fbb2fc`).
 - Downloaded by `verify/verify.py` from the v0.2.1 release; see `verify/sources.json`.
+- Same release, `constants.csv.gz`: every kernel constant in the export (1,484,733 rows; 61,941,660 bytes), with `in_cone`, `thm_mask` and `depth`. SHA-256 `2964f5236046325ac7884906cb9517b0aa582330dd48a07eef291cb579444820`, as published in the same `SHA256SUMS`. Used by hand for structure fields (METHOD.md §2 and §4); not downloaded by `verify.py`.
 
 ## Third-party certifications (not replicated by us)
 
