@@ -26,6 +26,7 @@ J. Shore, [`rh-proof-dependencies`](https://github.com/james-shore/rh-proof-depe
 - R. Zhang, *A preliminary note on Alpöge's proposed proof of the generalized Riemann hypothesis*, hexagon:2611.00809v2; also on the author's page at ihes.fr/~rzhang.
 - C. Huang, *An Arakelov-theoretic perspective on the Alpöge–Claude argument on RH, after Calegari–Dimitrov–Tang*, hexagon:2611.00833 (platform v1, 23 Nov 2026; PDF stamped v3).
 - H. Nashida, *What does the main inequality (⋆) assert?*, r8, 27 Nov 2026, CC BY 4.0, https://zenodo.org/records/24575852.
+- H. Nashida, *"Why is the Riemann hypothesis true?" The overall structure of the Sernau shortened proof — a guidebook to what is understood and what is not*, r7, 30 Nov 2026, CC BY 4.0, https://zenodo.org/records/24685460. Reads `lsernau/grh-lean@72fead1` (300,000-line edition). Used for §14 (the number of lifts m and the exponent 1/2).
 - A. Brenner, *The Riemann Hypothesis via Multiplicity Chains: An Exposition and Lean 4 Companion to the Alpöge–Claude Proof*, 27 Nov 2026.
 - rh-lean-roadmap (`docs/src/book/main.tex`, commit `c7755c1`).
 

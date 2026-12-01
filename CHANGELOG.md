@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New finding `findings/N1-square-root-scale.md`: where the square-root scale comes from, at the level of an accounting of powers of x. The mechanism was identified in the shortened proof by H. Nashida (guidebook r7, §14); we checked the corresponding balance in archive A. 15 claims added (C166–C180). N1 updated in the register (Partly answered, accounting level). Nashida's guidebook added to SOURCES.md.
 - METHOD.md §4: link to C. Yıldırım's Polymath message on `constants.csv.gz` added to the acknowledgment.
 - METHOD.md and SOURCES.md: Shore's `constants.csv.gz` added as the source for structure fields and other generated constants (same L3a evidence, finer granularity); example `D7.T_win`. Pointed out by C. Yıldırım.
 - New finding `findings/U5-M4-and-TheoremFSharp.md`: Rubinstein's Proposition M4 (zeta paper v2) compared with `TheoremFSharp`; the conclusion of `TheoremFSharp` follows from M4 through `FrameLA1` (deduction from the statements, not formalized in Lean). 22 claims added (C144–C165). U5 added to the register.
