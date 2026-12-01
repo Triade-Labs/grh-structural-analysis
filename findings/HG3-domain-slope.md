@@ -21,7 +21,7 @@ How does A bound from below the slope of the lattice of forms on the domain side
 
 **The domain lattice.** `(D.fm u).lat 0` is a Hermitian lattice in a structure `MemberForms` [C190, C191], whose embedded basis spans the subspace `A.Mu0` of vector-valued functions on a finite set of classes [C192]. It is linked formally to the lattice of the divisibility comparison: `MramL` is its preimage in the space of `Nu u` [C212–C214]. Its slope and maximal slope enter `Places_at`, together with the slopes of `Nu u` and the lengths of the map M → N [C215–C217], and are bounded in `SlopesM_at` [C218, C219].
 
-**An exact formula.** `ColSlopeEq` states an **equality**: the slope of `lat 0` is an explicit term in log T_u plus a sum of standard slopes indexed by τ [C193–C195]. A standard slope is −log det(G)/r, where G is the Gram matrix of an integral basis of the Weyl module of the corresponding weight for the Fock inner product, normalized by the norm of the highest-weight vector (`MuStd`, `stdGram`) [C196].
+**An exact formula.** `ColSlopeEq` states an **equality**: the slope of `lat 0` is an explicit term in log T_u plus a sum of standard slopes indexed by τ [C193–C195]. A standard slope is −log det(G)/r, where G is the Gram matrix of an integral basis of the Weyl module of the corresponding weight for the Fock inner product, normalized by the squared norm of the highest-weight vector (`MuStd`, `stdGram`) [C196].
 
 **Explicit bounds.** `StdSlopeLow` bounds a standard slope below by −(|ν|·log N + log c_ν), and `HookBound` gives 1 ≤ c_ν ≤ (ν₀ + N)^(N(N−1)/2) [C197, C198]. Both are proved in A [C199–C201]; `standard_slope_lower` is proved from a lower bound for a Gram matrix, Gram duality and the nabla basis of the dual Weyl module.
 
