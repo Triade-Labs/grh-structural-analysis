@@ -28,8 +28,10 @@ where Gx is the growth of the prime sum and the gain coefficient is Q = nT·m·b
 
 **Supported, quantitatively.** In A, as in S according to Nashida:
 - the gain grows like m;
-- one error term, divided by the gain, grows like m;
-- another behaves like x/m.
+- one error contribution, after division by the gain, is bounded above by a term of order m, up to factors involving ε;
+- another is bounded above by a term of order x/m.
+
+These are upper bounds used by the proof, not proved asymptotic equivalences.
 
 The proof controls both using a window around m ≈ √x. In an idealised form: with m = x^α the two contributions are x^(1−α) and x^α, and min over α of max(1−α, α) is 1/2.
 
