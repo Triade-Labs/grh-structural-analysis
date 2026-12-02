@@ -11,6 +11,12 @@
       "repository": "https://github.com/lsernau/grh-lean",
       "commit": "72fead1",
       "raw_base": "https://raw.githubusercontent.com/lsernau/grh-lean/72fead1/"
+    },
+    "S-lc": {
+      "description": "Community repository of the shortened proof (leanprover-community), commit used for the comparison in findings/Q2",
+      "repository": "https://github.com/leanprover-community/riemann-hypothesis",
+      "commit": "22d546e5c8797ac7da5bd6ef5a606b9238b93332",
+      "raw_base": "https://raw.githubusercontent.com/leanprover-community/riemann-hypothesis/22d546e5c8797ac7da5bd6ef5a606b9238b93332/"
     }
   },
   "dataset": {

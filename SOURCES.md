@@ -7,6 +7,7 @@
 | A (original) | [`CocoSgt/riemann-hypothesis-lean`](https://github.com/CocoSgt/riemann-hypothesis-lean/tree/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4) (mirror of L. Alpöge's archive; author's announcement: https://alpo.ge/remark.pdf) | `7cbf7a0c32fca1badf05931879a37c3f8a2b03b4` | Primary source of the findings |
 | A, community copy | [`leanprover-community/riemann-hypothesis`](https://github.com/leanprover-community/riemann-hypothesis), branch `original` | `40e56bab` | Agrees with the mirror on 174,793 `.lean` files (same paths and hashes) |
 | S (shortened proof) | [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean/tree/72fead1) (L. Sernau) | `72fead1` | Used only for comparison |
+| S, community repository | [`leanprover-community/riemann-hypothesis`](https://github.com/leanprover-community/riemann-hypothesis/tree/22d546e5c8797ac7da5bd6ef5a606b9238b93332), branch `main` | `22d546e5c8797ac7da5bd6ef5a606b9238b93332` | Used only for the comparison in findings/Q2 |
 
 ## Dependency dataset
 
@@ -27,6 +28,7 @@ J. Shore, [`rh-proof-dependencies`](https://github.com/james-shore/rh-proof-depe
 - C. Huang, *An Arakelov-theoretic perspective on the Alpöge–Claude argument on RH, after Calegari–Dimitrov–Tang*, hexagon:2611.00833 (platform v1, 23 Nov 2026; PDF stamped v3).
 - H. Nashida, *What does the main inequality (⋆) assert?*, r8, 27 Nov 2026, CC BY 4.0, https://zenodo.org/records/24575852.
 - H. Nashida, *"Why is the Riemann hypothesis true?" The overall structure of the Sernau shortened proof — a guidebook to what is understood and what is not*, r7, 30 Nov 2026, CC BY 4.0, https://zenodo.org/records/24685460. Reads `lsernau/grh-lean@72fead1` (300,000-line edition). Used for §14 (the number of lifts m and the exponent 1/2).
+- H. Nashida, same guidebook, r9, 2 Dec 2026, CC BY 4.0, https://zenodo.org/records/24685460 (PDF SHA-256 `a5658ba38d7b9b033577bc4bb2eb437f1123737a77fe83865bafee8203ab2154`). Used for §12.2 (U69: link between the predicted-divisibility side and the gain side, `le_divisibilityBound`), which led to the comparison in findings/Q2.
 - A. Brenner, *The Riemann Hypothesis via Multiplicity Chains: An Exposition and Lean 4 Companion to the Alpöge–Claude Proof*, 27 Nov 2026.
 - rh-lean-roadmap (`docs/src/book/main.tex`, commit `c7755c1`).
 
