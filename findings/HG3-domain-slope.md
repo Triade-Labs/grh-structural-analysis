@@ -17,7 +17,7 @@ How does A bound from below the slope of the lattice of forms on the domain side
 
 **Hilbert–Samuel, as used downstream.** `Prov.HS` [C186, C187] is the conjunction of nine arithmetic Hilbert–Samuel statements. In our reading of their statements, each conclusion compares intersection numbers, or an intersection number with an arithmetic volume defined as a `limsup` [C188, C189]. None of the nine is a bound at a fixed degree with explicit error.
 
-**The asymptotic slope bound is not used.** A states and proves an asymptotic lower bound for the mean slope of lattices of sections, `HilbertSamuel.SlopeLowerBound` (for every ε, for all large n) [C181]. Neither the statement, its proof, its conditional assembly nor the statement it is derived from is in the dependency graph of the final theorems [C182–C185].
+**The asymptotic slope bound is not in the dependency graph.** A states and proves an asymptotic lower bound for the mean slope of lattices of sections, `HilbertSamuel.SlopeLowerBound` (for every ε, for all large n) [C181]. Neither the statement, its proof, its conditional assembly nor the statement it is derived from is in the dependency graph of the final theorems [C182–C185].
 
 **The domain lattice.** `(D.fm u).lat 0` is a Hermitian lattice in a structure `MemberForms` [C190, C191], whose embedded basis spans the subspace `A.Mu0` of vector-valued functions on a finite set of classes [C192]. It is linked formally to the lattice of the divisibility comparison: `MramL` is its preimage in the space of `Nu u` [C212–C214]. Its slope and maximal slope enter `Places_at`, together with the slopes of `Nu u` and the lengths of the map M → N [C215–C217], and are bounded in `SlopesM_at` [C218, C219].
 
