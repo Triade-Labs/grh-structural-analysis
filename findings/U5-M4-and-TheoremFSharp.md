@@ -64,4 +64,6 @@ This is the rank hypothesis of M4 with η\* = η + 4√e and δ\* = δ. The dedu
 
 C. Yıldırım has published a Claude-assisted check of the numbered statements of Parts I–II of the same text against the Lean code (Polymath, `overall structure`, topic "An outline of the shorter lean proof", 28 Nov 2026; Zulip registration required). Proposition M4 is in Part III, so the two checks have complementary declared scopes.
 
+**Earlier exposition (Zhang).** R. Zhang, *A preliminary note on Alpöge's proposed proof of the generalized Riemann hypothesis*, hexagon:2611.00809v2 (22 Nov 2026), Lemma 4.2 and Proposition 4.3 (pp. 43–45), states and proves a structurally corresponding mean-slope inequality with corank control, with the same error term 4u·log(1 + H/u) + (η + 4√e)·H divided by 1 − δ. We have not shown that his statement and `TheoremFSharp` are formally equivalent. He relates the corank lemma to finite normalized tight frames (J. J. Benedetto and M. Fickus, 2003); this is a precedent for the frame analogy, not for the inequality, whose originality remains open (U-ORIG, IN4). In his note the author states that most of the text from §2 on was written with an AI model reading the Lean code of A, and that he cannot guarantee its faithfulness to the code.
+
 Status in [registers/UNKNOWN.md](../registers/UNKNOWN.md): U5, answered in the direction stated above.

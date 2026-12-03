@@ -24,7 +24,7 @@ J. Shore, [`rh-proof-dependencies`](https://github.com/james-shore/rh-proof-depe
 ## Expositions and notes (all declare some AI assistance)
 
 - M. Rubinstein, *The Alpöge–Claude proof of the Riemann hypothesis explained for the Riemann zeta function*, v2, 22 Nov 2026, https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/.
-- R. Zhang, *A preliminary note on Alpöge's proposed proof of the generalized Riemann hypothesis*, hexagon:2611.00809v2; also on the author's page at ihes.fr/~rzhang.
+- R. Zhang, *A preliminary note on Alpöge's proposed proof of the generalized Riemann hypothesis*, hexagon:2611.00809v2, 22 Nov 2026, 76 pages; also on the author's page at ihes.fr/~rzhang. Our copy: PDF SHA-256 `81b11a64cb4d1085a1ad91231febde6b0cceb290492db79228ae685335842a22`. The author states that most of the text from §2 on was written with an AI model reading the Lean code of A. Read in full on 3 Dec 2026 by both models; it was first used only for selected sections. Credited in findings/N1, D1, U5, Q2 and HG3.
 - C. Huang, *An Arakelov-theoretic perspective on the Alpöge–Claude argument on RH, after Calegari–Dimitrov–Tang*, hexagon:2611.00833 (platform v1, 23 Nov 2026; PDF stamped v3).
 - H. Nashida, *What does the main inequality (⋆) assert?*, r8, 27 Nov 2026, CC BY 4.0, https://zenodo.org/records/24575852.
 - H. Nashida, *"Why is the Riemann hypothesis true?" The overall structure of the Sernau shortened proof — a guidebook to what is understood and what is not*, r7, 30 Nov 2026, CC BY 4.0, https://zenodo.org/records/24685460. Reads `lsernau/grh-lean@72fead1` (300,000-line edition). Used for §14 (the number of lifts m and the exponent 1/2).
