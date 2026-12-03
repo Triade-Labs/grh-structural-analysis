@@ -45,6 +45,15 @@ Not in the dependency graph: the parallel route `shapeWin` → `plugWin` → `pl
 - INFERENCE (medium–low confidence): the mass and volume inputs are where the covolume bound enters (the bound our earlier analysis calls `L3main`; the name is ours, not the archive's). `BaseVolumeEqualsMass` is the only covolume-type input we found on this stretch. We have not established that it is the bound itself.
 - Reading the calls is not reading the proofs. The meaning of the calls above is our reading (level L3b in METHOD.md).
 
-## 5. External convergence
+## 5. External convergence and earlier descriptions
+
+**Earlier description of the same structure (Zhang).** R. Zhang, *A preliminary note on Alpöge's proposed proof of the generalized Riemann hypothesis*, hexagon:2611.00809v2 (22 Nov 2026) had already described, for archive A:
+- the main term M(a, w) = a·(log a − 1 − γ + ℓ_κ − (1/f)·Σ_{ρ∈Φ} log w_ρ), with ℓ_κ = L′/L(1, κ) (§3.2, eq. 3.3, p. 22);
+- the CM period through Chowla–Selberg, log Ω = γ + log(π/v) − ℓ_κ, and the identity (4.5) D_div − A·L_w = M_tot, by which the finite valuations and the archimedean norms account for exactly the main term subtracted from the sums over prime powers (§4.5, p. 49);
+- the overall architecture, from the divisibility of period values and the slopes of lattices, through the bound on A_tot − M_tot and the choice of m, to the exclusion of zeros (Figure 1, p. 11);
+- the one-sided criterion: if a positive combination M_X of the corrected prime-power sums satisfies M_X(x) ≤ C·x^ϑ for every x in [Y, Y^(1+δ)], for arbitrarily large Y, then the corresponding L-functions have no zeros in Re(s) > ϑ, away from the pole of ζ(s) at s = 1 (§2, Prop. 2.1, p. 15; proof pp. 17–19).
+
+In his note the author states that most of the text from §2 on was written with an AI model reading the Lean code of A, and that he cannot guarantee its faithfulness to the code. Points 2–3 of §2 and steps 5–7 of §3 above therefore locate in the Lean source a structure that Zhang had already described. Ours are the localization of the declarations and the claims, not the architecture.
+
 
 H. Nashida (note r8, 27 Nov 2026; see SOURCES.md) independently identifies the main inequality of archive A with the conclusion of `Deduction.ch_top`, in its per-u form (§8.1). This is a convergence between two AI-assisted analyses, not a specialist validation.
