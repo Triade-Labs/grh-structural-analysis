@@ -3,7 +3,7 @@
 **Status:** answered on one path (localization and mechanism), with declared limits. Internal addendum Q2 v1.1 (Italian), ratified 2 Dec 2026. Claims C220–C251.
 
 **Credit.**
-- **Hiroyuki Nashida**'s guidebook r9 (§12.2, pp. 85–86; Zenodo 24685460) asks, for the shortened proof, whether the quantities of the predicted-divisibility side and those of the gain and lower-bound side are linked by an identity after unfolding definitions (his U69), and finds that they are linked by the inequality `le_divisibilityBound`. His question is what led us to compare our reading of archive A with the shortened proof (§4).
+- **Hiroyuki Nashida**'s guidebook r9 (§12.2, pp. 85–86, and §12.3; Zenodo link UNVERIFIED, identified by its SHA-256: see SOURCES.md) asks, for the shortened proof, whether the quantities of the predicted-divisibility side and those of the gain and lower-bound side are linked by an identity after unfolding definitions (his U69), and finds that they are linked by the inequality `le_divisibilityBound`. His question is what led us to compare our reading of archive A with the shortened proof (§4).
 - **James Shore**'s dataset `rh-proof-dependencies` v0.2.1 (`cone-decls`, `constants.csv.gz`) is what lets us say which declarations belong to the dependency graph of the final theorems.
 
 What follows is our own reading of archive A at `7cbf7a0`, and a check of the shortened proof at `leanprover-community/riemann-hypothesis@22d546e5`. We claim no novelty or priority.
@@ -51,7 +51,7 @@ There are two distinct routes from the gain and τ to the lattice side: τ throu
 
 ## 4. Comparison with the shortened proof
 
-Checked by ChatGPT (G) at `leanprover-community/riemann-hypothesis@22d546e5`, starting from Nashida's U69. Nashida had already identified the local lemma `localPrimeSum_add_le_mul_tsum_partnerTerm_add` and the inequality `le_divisibilityBound` (r9, §12.2); what is added here is a reading of the comparison mechanism and the comparison with A.
+Checked by ChatGPT (G) at `leanprover-community/riemann-hypothesis@22d546e5`, starting from Nashida's U69. On `lsernau/grh-lean@72fead1`, Nashida had already documented the local lemma `localPrimeSum_add_le_mul_tsum_partnerTerm_add` and the inequality `le_divisibilityBound` (r9, §12.2), and the definition of `gain` through `localPrimeSum` and the role of the inert primes (r9, §12.3). The two points below on S are therefore his. Ours are only the check of the same declarations on the community copy `leanprover-community/riemann-hypothesis@22d546e5` (claims C247–C251, with the line numbers of that copy) and the comparison with A.
 
 - In S, `gain` is defined **directly** through local prime sums (`localPrimeSum`) [C247, C248], not as a field later identified with an expression.
 - `divisibilityBound` [C249] is linked to the gain by a term-by-term comparison of series (`localPrimeSum_add_le_mul_tsum_partnerTerm_add`) [C250], aggregated over places in `le_divisibilityBound` [C251], which bounds `divisibilityBound` from below by gain/m minus explicit correction terms.
